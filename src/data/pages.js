@@ -1,0 +1,121 @@
+/**
+ * Les 10 écrans, dans l'ordre.
+ * Pour changer un texte, modifie uniquement ce fichier :
+ * la navigation suit le tableau tout seul.
+ */
+import kissImage from "../assets/kiss.jpg";
+
+
+export const pages = [
+  {
+    id: "welcome",
+    theme: "rose",
+    decor: "welcome",
+    illustration: "star",
+    tone: "soft",
+    message: "I made something for you 🤭",
+    note: "Disclaimer: this is not me being chalant, i'm just bored and i have coding skills",
+    button: "Open",
+  },
+  {
+    id: "greeting",
+    theme: "lavender",
+    decor: "hearts",
+    illustration: "heart",
+    tone: "playful",
+    message: "Dear mr nigga couscous,",
+    button: "Next",
+  },
+  {
+    id: "reminder",
+    theme: "sky",
+    decor: "stars",
+    illustration: "stars",
+    message: "You're a hard working man.",
+    note: "And I hope you know how proud you should be of yourself.",
+    button: "Appuie if u agree",
+  },
+  {
+    id: "climb",
+    theme: "mint",
+    decor: "hills",
+    illustration: "climb",
+    message: "Good things are coming",
+    note: "One step at a time. You're doing better than you think.",
+    button: "Next →",
+  },
+  {
+    id: "studies",
+    theme: "study",
+    decor: "study",
+    illustration: "study",
+    message: "Your hard work today is building the future you're dreaming of.",
+    note: "Think about Abdourahman",
+    button: "Next →",
+  },
+  {
+    id: "internship",
+    theme: "career",
+    decor: "career",
+    illustration: "launch",
+    message:
+      "The right opportunity will come. Don't let a few rejections make you doubt your worth ok? 😔",
+    note: "You're talented, capable and you have a big dih. I believe in you ",
+    button: "Next →",
+  },
+  {
+    id: "break",
+    theme: "rest",
+    decor: "rest",
+    illustration: "rest",
+    message: "Reminder: You're a human being, not a productivity machine.",
+    note: "Rest when you need to. You deserve happiness outside of your achievements too.",
+    button: "Next →",
+  },
+  {
+    id: "confidence",
+    theme: "spark",
+    decor: "sparkle",
+    illustration: "sparkle",
+    message: "Never underestimate yourself. You're capable of amazing things.",
+    note: "Like litteraly anything and I'm always there for u whenever u need🥺",
+    button: "Next →",
+  },
+  {
+    id: "personal",
+    theme: "love",
+    decor: "love",
+    illustration: "letter",
+    message: "Whatever happens, I hope you never forget how amazing you are.",
+    note: "I'm always rooting for you. Even on the days when you don't believe in yourself.",
+    button: "Next →",
+  },
+  {
+    id: "finale",
+    theme: "finale",
+    decor: "finale",
+    message: "That's it for today, cutie! ",
+    note: "Hope you're working rn and not wasting time.",
+    image: kissImage,
+    button: "Replay?",
+    confetti: true,
+  },
+    {
+    id: "last",
+    theme: "finale",
+    decor: "finale",
+    message: "Hope it made your day better and not pissed u off lol ",
+    note: "I just wanted to boost you a little",
+    button: "Next",
+    confetti: true,
+  },
+    {
+    id: "lastest",
+    theme: "love",
+    decor: "finale",
+    illustration:"heart",
+    message: "love uuuu 💋",
+    button: "Again?",
+    confetti: true,
+    },
+]
