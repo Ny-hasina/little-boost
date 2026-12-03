@@ -23,7 +23,7 @@ export const pages = [
     decor: "hearts",
     illustration: "heart",
     tone: "playful",
-    message: "Dear mr nigga couscous,",
+    message: "Hi nigga,",
     button: "Next",
   },
   {
