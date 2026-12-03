@@ -97,7 +97,7 @@ export const pages = [
     message: "That's it for today, cutie! ",
     note: "Hope you're working rn and not wasting time.",
     image: kissImage,
-    button: "Replay?",
+    button: "neeext",
     confetti: true,
   },
     {
